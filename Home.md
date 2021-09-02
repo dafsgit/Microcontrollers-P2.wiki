@@ -18,11 +18,13 @@ Software de captura de esquemas, simulación y auto-ruteado, capaz de simular en
 
  2) PIC18F4550: circuito integrado programable capaz de realizar y controlar tareas programadas. 8 Bits, 48 MHz, 32 KB, 2 KB, 40 pines.
 
- 3) 8 switches: dispositivo utilizado para realizar una función programada al cambiar de estado (bajo a alto y viceversa).
+ 3) 2 push button: componente eléctrico que realiza cierta función al presionarse, puesto que permite o evita el paso de corriente.
 
  4) Display de 7 segmentos: dispositivo electrónico de visualización, son utilizados para representar números o letras.
 
- 5) Resistencias de 10k ohms: componente eléctrico utilizado para reducir la cantidad de corriente que pasa a través de un conductor.
+ 5) Resistencias de 1k ohms: componente eléctrico utilizado para reducir la cantidad de corriente que pasa a través de un conductor.
+ 
+ 6) 5 LEDS: diodo emisor de luz.
 
 # **Descripción**
 
