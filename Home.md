@@ -34,5 +34,9 @@ Software de captura de esquemas, simulación y auto-ruteado, capaz de simular en
 # **Resultados**
 
 # **Conclusiones**
-_¿Se cumplieron los objetivos de la práctica? ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números? De ser
-así, ¿cómo lo solucionaste?_
+¿Generaste los retrasos de forma individual? ¿Qué harías si tuvieras que hacer 100 diferentes retrasos?
+Menciona algún otro problema presentado y la forma de solucionarlo.
+
+Consideramos que la mejor manera de trabajar los retrasos era a través de elegir una velocidad (retraso) 'base' que pudiéramos repetir un determinado número de veces para generar el resto de las velocidades, esto debido a: evitar generar cada retraso de forma individual ya que esto hubiera generado muchas líneas de código; y por otro lado intentamos implementar como 'base' para cada velocidad la velocidad que le antecedía, sin embargo esto generó un aumento en el nivel de complejidad del programa por lo que decidimos evitar este acercamiento.
+
+Presentamos un poco de problemas con la exactitud de los tiempos, aunque el porcentaje de error no era demaisado alto y logramos encontrar soluciones simples para lidiar con esta problemática. También nos enfrentamos a la dificultad de ponerle un límite al rango de velocidades, esto fue resuelto de manera sencilla con un par de condiciones.
