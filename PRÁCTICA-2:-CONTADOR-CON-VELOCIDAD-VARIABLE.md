@@ -1,17 +1,20 @@
 # **Resumen**
+A lo largo de esta práctica se desarrolló un programa que permitía visualizar un contador de 9 a 0 en un display de 7 segmentos, basado en microcontrolador. Este contador permitía usar cinco distintas velocidades, las cuales (en segundos) serían de 0.1, 0.5, 1, 5 y 10. 
+
+Además de esto, se debía incluir la presencia de 5 leds que ayudarían a indicar la velocidad seleccionada, de forma que, al tener ese led activo, este parpadearía a la misma velocidad a la que corresponde. La implementación de todo esto con el objetivo de familiarizarse y trabajar con la presencia de _delays_ que provocan retraso al ejecutar un sistema.
+
+De acuerdo con nuestra implementación, al momento de conectar el circuito a la corriente, lo primero que visualizaríamos es el conteo en el estado (velocidad) default, es decir, a 1 segundo. Para cambiar entre velocidades nos apoyaríamos con 2 _push button_, el de la izquierda para decrementar la velocidad y el de la derecha para aumentarla. Al llegar a alguna de las velocidades de los extremos y querer “sobrepasar” el límite, la velocidad regresaría a Default. 
+
+Para conseguir los tiempos esperados necesitábamos una base de tiempo, la cual fue de 100ms, considerando que era el común divisor más optimo para trabajar. Una de las instrucciones principales para obtener este tiempo fue _NOP_, con la cual se gastaban ciclos de reloj sin operar. A partir de esto, para los demás tiempos esta base fue útil de forma que ejecutando esta función determinado número de veces, nos daría el tiempo esperado. Por tomar un ejemplo, al determinar la velocidad default (1s), la función de velocidad ejecutaría 10 veces la función de la base de 100 ms. De esta forma, al probarlo en _Proteus_ comprobamos el correcto funcionamiento del contador de forma simulada. Posteriormente se implementó en el microcontrolador para realizar mediciones físicas con ayuda del osciloscopio. Al medir el periodo de la señal, comprobamos que a pesar de que sí tenía cierto _delay_ en cada velocidad, los tiempos eran bastante aproximados a lo esperado.
+
 
 # **Conceptos básicos**
-### _Lenguaje ensamblador_
-Lenguaje de bajo nivel que constituye una representación directa del _código máquina_ legible para personas. Es un código escrito para ser utilizado en microprocesadores.
 
-### _PIC18F4550_
-Es un circuito integrado programable capaz de poder realizar y controlar tareas en repetidas veces. El MCU cuenta con 8 Bits, 48 MHz, 32 KB, 2 KB, 40 Pines y pertenece a la familia de microcontroladores PIC18 de _Microchip_.
+### _Señal de reloj_
+Señal binaria que sirve para coordinar las acciones de un circuito, para el caso del microcontrolador PIC18f4550 contamos con ciclos de 4MHz.
 
-### _MPLAB X IDE_
-Editor IDE gratuito destinado para desarrollar, configurar, depurar y calificar diseños integrados para la mayoría de los microcontroladores, microprocesadores y controladores de señales digitales de Microchip.
-
-### _Proteus Design Suite_
-Software de captura de esquemas, simulación y auto-ruteado, capaz de simular en tiempo real sistemas completos basados en microcontrolador.
+### _Instrucción NOP_
+Instrucción de _ensamblador_ que realiza un simple ciclo sin operar.
 
 # **Materiales**
  1) Protoboard: tablero con orificios conectados eléctricamente entre sí en el interior, sirve para el armado de circuitos debido a que se pueden conectar componentes eléctricos y cables.
