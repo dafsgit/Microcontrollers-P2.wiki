@@ -175,21 +175,21 @@ El programa se editó en _MPLAB X IDE_ y se programó en lenguaje ensamblador. S
 Para armar el circuito completo se utilizó el PIC18F4550, 7 resistencias de 10K ohms, una de 50 ohms, 5 LEDs, 2 push buttons, un display de 7 segmentos y la representación de una fuente de voltaje de 5V para simular la señal en ALTO.
 
 El esquemático del circuito se ve así:
-----------------------------------------------------imagen
+![](https://github.com/dafsgit/Microcontrollers-P2/blob/main/images/circuito.png)
 
-Una vez que se verificó que los tiempos fueran muy similares a la realidad, el circuito se armó en físico, programando el PIC18F4550 con ayuda del Pickit 3 y MPLAB X IPE. El vídeo del funcionamiento se puede encontrar dando click aquí.---------------------------hipervínculo
+Una vez que se verificó que los tiempos fueran muy similares a la realidad, el circuito se armó en físico, programando el PIC18F4550 con ayuda del Pickit 3 y MPLAB X IPE. El vídeo del funcionamiento se puede encontrar dando clic [AQUÍ](https://youtu.be/0tVbBQjkvKE).
 
 Por otro lado, en el osciloscopio se verificó la precisión de los tiempos, ya que los LEDs intercambian su estado en cada número. Esto significa que en un número se enciende el LED del nivel correspondiente y cuando cambie al siguiente, se apaga. Así que midiendo el periodo en el osciloscopio, debería dar el doble del intervalo de cada nivel:
 * Nivel 1: debería dar 0.2 segundos. El valor real es 222ms, lo cual tiene un porcentaje de error del 11%.
----------------imagen N1
+![](https://github.com/dafsgit/Microcontrollers-P2/blob/main/images/n1.jpeg)
 * Nivel 2: debería dar 1 segundo. El valor real es 880ms, lo cual tiene un porcentaje de error del 12%.
----------------imagen N2
+![](https://github.com/dafsgit/Microcontrollers-P2/blob/main/images/n2.jpeg)
 * Nivel 3: debería dar 2 segundos. El valor real es 1.98s, lo cual tiene un porcentaje de error del 1%.
----------------imagen N3
+![](https://github.com/dafsgit/Microcontrollers-P2/blob/main/images/n3.jpeg)
 * Nivel 4: debería dar 10 segundos. El valor real es 10.8ms, lo cual tiene un porcentaje de error del 8%.
----------------imagen N4
+![](https://github.com/dafsgit/Microcontrollers-P2/blob/main/images/n4.jpeg)
 * Nivel 5: debería dar 20 segundos. El valor real es 21.6ms, lo cual tiene un porcentaje de error del 8%.
----------------imagen N5
+![](https://github.com/dafsgit/Microcontrollers-P2/blob/main/images/n5.jpeg)
 
 Lo que podemos notar, es que el porcentaje de error es más grande en los tiempos menores, no obstante, el mejor tiempo fue el del nivel 3 (1 segundo), que es la velocidad default.
 
